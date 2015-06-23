@@ -54,3 +54,37 @@ RewriteCond %{REQUEST_FILENAME} !-f
 RewriteRule ^ index.abc [QSA,L]
 RewriteRule .* - [E=REMOTE_USER:%{HTTP:Authorization},L]
 ```
+
+How it works
+------------
+
+Thanks to **binfmt_misc** our `.abc` files are executable
+
+so adding
+```apache
+Options +ExecCGI
+AddHandler cgi-script .abc
+```
+is enough to run any `.abc` files as CGI
+
+You will have to make the file executable (eg. `chmod +x`)  
+otherwise when reaching for the file the server will return  
+an **HTTP Error 500**.
+
+The rewrite rules are basically this
+  - if the file does not exists
+  - redirect everything towards the file `index.abc`
+  - the `E=REMOTE_USER:%{HTTP:Authorization` is to correct  
+    a problem with Apache which does not pass trough  
+    authentification credentials under CGI
+
+This is one way to do it, here we took the choice
+to compile all AS3 source code to one `index.abc` file
+and to redirect all requests to that unique file.
+
+This has the advantage to keep things simple,
+for compilation and deployement on the server,
+and also allow you to mix static files which
+will be served directly by Apache instead of being
+routed to your `index.abc`.
+
