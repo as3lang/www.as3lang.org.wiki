@@ -46,7 +46,7 @@ To run our CGI we use Apache and so here our apache conf for as3lang.org
 ```
 
 You will also need an `.htaccess` file in your web root (htdocs)
-```
+```apache
 ErrorDocument 500 /500.html
 
 RewriteEngine On
