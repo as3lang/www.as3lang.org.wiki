@@ -131,3 +131,5 @@ To run those ABC files under Apache now we can simply use
 AddHandler cgi-script .abc
 ```
 
+As a final note, if you reboot the server you will lose the binfmt_misc configuration,
+to make it available on reboot you need to configure a script in your rc.local
