@@ -85,3 +85,5 @@ here the full command line to compile with `asc.jar`
 ```sh
 $ java -jar /sdk/redtamarin/lib/asc.jar -AS3 -md -strict -optimize -import /sdk/redtamarin/lib-abc/redtamarin.abc src/index.as
 ```
+
+You would still need to download the Redtmarin SDK with this method.
