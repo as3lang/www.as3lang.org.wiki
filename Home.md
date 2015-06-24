@@ -1,6 +1,6 @@
 Welcome to the www.as3lang.org wiki!
 
-Server Setup
-------------
+Configuration
+-------------
 
-[[Link Text|WikiLink]]
+[[Linux Server|Linux-Server-Configuration]]
