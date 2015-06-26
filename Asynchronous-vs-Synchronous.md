@@ -118,7 +118,8 @@ TODO
 explain Apache prefork / workers
 
 see: [Apache MPM worker](http://httpd.apache.org/docs/2.0/mod/worker.html)  
-see: [Understanding Apache 2 MPM](https://www.garron.me/en/blog/apache2-mpm-worker-prefork-php.html)
+see: [Understanding Apache 2 MPM](https://www.garron.me/en/blog/apache2-mpm-worker-prefork-php.html)  
+see: [Apache: multi-threaded vs multi-process](http://blog.hemantthorat.com/apache-prefork-vs-worker-mpm/)
 
 
 Single-threaded Asynchronous HTTP Input/Output
@@ -129,4 +130,5 @@ TODO
 explain Node.js event loop
 
 see: [Understanding the node.js event loop](http://blog.mixu.net/2011/02/01/understanding-the-node-js-event-loop/)  
-see: [Node.js introduction for synchronous guys](https://github.com/Perennials/articles/blob/master/Nodejs-introduction-for-synchronous-guys.md)
+see: [Node.js introduction for synchronous guys](https://github.com/Perennials/articles/blob/master/Nodejs-introduction-for-synchronous-guys.md)  
+see: [From PHP to Node.js](http://blog.soulserv.net/from-php-to-nodejs-part-i-prologue/)
